@@ -5,7 +5,7 @@ Uploaders: Alf Gaida <agaida@siduction.org>,
            ChangZhuo Chen (陳昌倬) <czchen@debian.org>,
            Andrew Lee (李健秋) <ajqlee@debian.org>
 Section: x11
-Build-Depends: debhelper-compat (= 13),
+Build-Depends: debhelper-compat (= 14),
                layer-shell-qt (>= 6.0.0),
                libkf6windowsystem-dev (>= 6.0.0),
                liblayershellqtinterface-dev (>= 6.0.0),
@@ -26,11 +26,7 @@ Homepage: https://github.com/lxqt/lxqt-session
 
 Package: lxqt-session
 Architecture: any
-Depends: lxqt-qtplugin,
-         lxqt-themes | lxqt-theme,
-         x11-xkb-utils,
-         ${misc:Depends},
-         ${shlibs:Depends}
+Depends: lxqt-qtplugin, lxqt-themes | lxqt-theme, x11-xkb-utils
 Recommends: dbus-bin,
             lxqt-config,
             lxqt-notificationd,
@@ -59,7 +55,7 @@ Package: lxqt-session-l10n
 Architecture: all
 Multi-Arch: foreign
 Section: localization
-Depends: qt6-translations-l10n, ${misc:Depends}
+Depends: qt6-translations-l10n
 Description: Language package for lxqt-session
  LXQt is an advanced, easy-to-use, and fast desktop environment based on
  Qt technologies.  It has been tailored for users who value simplicity,
