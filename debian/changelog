@@ -6,6 +6,12 @@ lxqt-session (2.5.0-0ubuntu1) tenacious; urgency=medium
 
  -- Simon Quigley <tsimonq2@debian.org>  Wed, 04 Nov 2026 21:46:30 -0600
 
+lxqt-session (2.4.0-0ubuntu2) stonking; urgency=medium
+
+  * No-change rebuild for libproc soname.
+
+ -- Matthias Klose <doko@ubuntu.com>  Tue, 22 Sep 2026 10:40:47 +0200
+
 lxqt-session (2.4.0-0ubuntu1) stonking; urgency=medium
 
   [ Simon Quigley ]
